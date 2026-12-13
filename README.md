@@ -17,7 +17,7 @@ I develop explainable deep learning models for medical image analysis and lead r
 | [Deep learning approaches for multi-class leather texture defect classification](https://doi.org/10.1109/ICCCNT61001.2024.10725952) | IEEE ICCCNT, 2024 | 35 |
 | [Comparative performance analysis of transformer-based pre-trained models for detecting keratoconus disease](https://arxiv.org/abs/2408.09005) | arXiv, 2024 | 33 |
 | [Vision transformer embedded feature fusion model with pre-trained transformers for keratoconus disease classification](https://doi.org/10.28991/ESJ-2025-09-02-027) | Emerging Science Journal, 2025 | 23 |
-| [Kidney disease classification using deep learning and model interpretability](https://doi.org/10.1109/ICCSC66714.2025.11135164) | IEEE ICCSC, 2025 | 20 |
+| [Kidney disease classification using deep learning and model interpretability](https://doi.org/10.1109/ICCSC66714.2025.11135276) | IEEE ICCSC, 2025 | 20 |
 | [Enhancing cervical cancer diagnosis through explainable AI and deep learning techniques](https://doi.org/10.1007/978-981-95-1365-9_32) | Springer, ICTIS 2025 | 14 |
 
 Eleven publications, 139 citations, h-index 6 (Google Scholar, December 2026).
