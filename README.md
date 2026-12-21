@@ -1,6 +1,7 @@
 ## Md Imran Kabir Joy
 
-**Machine Learning Researcher · Industrial Project Manager, UpSkill Consultancy Inc.**
+**Industrial Project Manager (R&D) | Machine Learning & Healthcare AI Researcher**  
+UpSkill Consultancy Inc.
 
 I develop explainable deep learning models for medical image analysis and lead research and development at UpSkill Consultancy Inc.
 
