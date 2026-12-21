@@ -21,7 +21,7 @@ I develop explainable deep learning models for medical image analysis and lead r
 | [Kidney disease classification using deep learning and model interpretability](https://doi.org/10.1109/ICCSC66714.2025.11135276) | IEEE ICCSC, 2025 | 20 |
 | [Enhancing cervical cancer diagnosis through explainable AI and deep learning techniques](https://doi.org/10.1007/978-981-95-1365-9_32) | Springer, ICTIS 2025 | 14 |
 
-Ten published works, 139 citations, h-index 6 (Google Scholar, December 2026).
+Eleven published works, 139 citations, h-index 6 (Google Scholar, December 2026).
 
 ### Experience
 - **Industrial Project Manager**, UpSkill Consultancy Inc. (2026 – present)
